@@ -1,0 +1,302 @@
+[
+  {
+    "question": "Which Sustainable Development Goal focuses on making cities inclusive, safe, resilient, and sustainable?",
+    "options": ["SDG 9", "SDG 11", "SDG 7", "SDG 13"],
+    "correct": 1,
+    "explanation": "SDG 11 is about Sustainable Cities and Communities."
+  },
+  {
+    "question": "What are the two main categories of household waste?",
+    "options": ["Biodegradable and Non-biodegradable", "Dry and Wet", "Organic and Plastic", "Hazardous and Safe"],
+    "correct": 1,
+    "explanation": "Household waste is commonly segregated into dry and wet categories."
+  },
+  {
+    "question": "Which of the following is an example of wet waste?",
+    "options": ["Plastic bottles", "Vegetable peels", "Cardboard boxes", "Glass jars"],
+    "correct": 1,
+    "explanation": "Wet waste includes organic materials such as food scraps and vegetable peels."
+  },
+  {
+    "question": "Which type of waste includes paper, metal, and plastic items?",
+    "options": ["Wet waste", "Dry waste", "Organic waste", "Hazardous waste"],
+    "correct": 1,
+    "explanation": "Dry waste refers to non-biodegradable materials like paper, metal, and plastic."
+  },
+  {
+    "question": "Why is waste segregation important?",
+    "options": ["It increases waste", "It reduces recycling", "It helps in efficient recycling and disposal", "It pollutes air"],
+    "correct": 2,
+    "explanation": "Segregation helps ensure proper recycling and safe waste management."
+  },
+  {
+    "question": "Which bin color is usually used for wet waste in India?",
+    "options": ["Blue", "Green", "Red", "Yellow"],
+    "correct": 1,
+    "explanation": "Green bins are used for wet (biodegradable) waste in India."
+  },
+  {
+    "question": "What color bin is used for dry waste in India?",
+    "options": ["Blue", "Green", "Red", "Black"],
+    "correct": 0,
+    "explanation": "Blue bins are designated for dry waste such as plastic and paper."
+  },
+  {
+    "question": "Which type of waste can be composted?",
+    "options": ["Plastic", "Food scraps", "Metal", "Glass"],
+    "correct": 1,
+    "explanation": "Food scraps and other organic materials can be composted."
+  },
+  {
+    "question": "What is composting?",
+    "options": ["Burning waste", "Recycling plastic", "Decomposing organic waste naturally", "Dumping waste in landfills"],
+    "correct": 2,
+    "explanation": "Composting is the process of converting organic waste into natural fertilizer."
+  },
+  {
+    "question": "Which gas is produced in large amounts from landfills?",
+    "options": ["Oxygen", "Methane", "Nitrogen", "Helium"],
+    "correct": 1,
+    "explanation": "Methane is produced from the decomposition of organic waste in landfills."
+  },
+  {
+    "question": "Which of these is a renewable resource?",
+    "options": ["Coal", "Petroleum", "Solar energy", "Natural gas"],
+    "correct": 2,
+    "explanation": "Solar energy is renewable and sustainable."
+  },
+  {
+    "question": "What is the 3R principle in waste management?",
+    "options": ["Reduce, Reuse, Recycle", "Reuse, Repair, Replace", "Recycle, Restore, Reduce", "Recover, Reuse, Recycle"],
+    "correct": 0,
+    "explanation": "The 3Rs—Reduce, Reuse, and Recycle—encourage sustainable waste practices."
+  },
+  {
+    "question": "Which of these materials takes the longest to decompose?",
+    "options": ["Paper", "Banana peel", "Plastic bottle", "Cardboard"],
+    "correct": 2,
+    "explanation": "Plastic can take hundreds of years to decompose."
+  },
+  {
+    "question": "Which SDG number represents climate action?",
+    "options": ["SDG 11", "SDG 12", "SDG 13", "SDG 15"],
+    "correct": 2,
+    "explanation": "SDG 13 focuses on Climate Action."
+  },
+  {
+    "question": "What does recycling help reduce?",
+    "options": ["Energy efficiency", "Landfill waste", "Composting rate", "Air quality"],
+    "correct": 1,
+    "explanation": "Recycling reduces the amount of waste sent to landfills."
+  },
+  {
+    "question": "Which of these is NOT recyclable?",
+    "options": ["Glass bottles", "Plastic bags", "Paper", "Wet food waste"],
+    "correct": 3,
+    "explanation": "Wet food waste is compostable, not recyclable."
+  },
+  {
+    "question": "What is an example of e-waste?",
+    "options": ["Newspaper", "Plastic bag", "Old mobile phone", "Banana peel"],
+    "correct": 2,
+    "explanation": "Electronic items like old phones and computers are e-waste."
+  },
+  {
+    "question": "Which practice helps in sustainable living?",
+    "options": ["Using single-use plastics", "Using public transport", "Leaving lights on", "Wasting water"],
+    "correct": 1,
+    "explanation": "Using public transport reduces carbon emissions and promotes sustainability."
+  },
+  {
+    "question": "Which sector generates the most urban waste?",
+    "options": ["Residential", "Agriculture", "Mining", "Forestry"],
+    "correct": 0,
+    "explanation": "Residential areas contribute most to urban solid waste."
+  },
+  {
+    "question": "What is the main goal of waste segregation at source?",
+    "options": ["To mix waste together", "To simplify collection", "To promote recycling and composting", "To increase landfill waste"],
+    "correct": 2,
+    "explanation": "Segregation at source makes recycling and composting efficient."
+  },
+  {
+    "question": "Which SDG focuses on Responsible Consumption and Production?",
+    "options": ["SDG 9", "SDG 10", "SDG 12", "SDG 14"],
+    "correct": 2,
+    "explanation": "SDG 12 promotes sustainable consumption and production patterns."
+  },
+  {
+    "question": "What does 'biodegradable' mean?",
+    "options": ["Cannot be decomposed", "Can be decomposed by microorganisms", "Only reusable", "Non-organic material"],
+    "correct": 1,
+    "explanation": "Biodegradable materials can decompose naturally by microorganisms."
+  },
+  {
+    "question": "Which of these is an example of dry waste?",
+    "options": ["Plastic bottle", "Food peel", "Leftover rice", "Tea leaves"],
+    "correct": 0,
+    "explanation": "Plastic bottles are non-biodegradable dry waste."
+  },
+  {
+    "question": "What is the full form of SDG?",
+    "options": ["Sustainable Development Goals", "Safe Development Group", "Smart Digital Growth", "Sustainable Data Goals"],
+    "correct": 0,
+    "explanation": "SDG stands for Sustainable Development Goals set by the UN."
+  },
+  {
+    "question": "Which country adopted the Swachh Bharat Mission?",
+    "options": ["India", "China", "Nepal", "Bangladesh"],
+    "correct": 0,
+    "explanation": "India launched the Swachh Bharat Mission to promote cleanliness and sanitation."
+  },
+  {
+    "question": "What is the main benefit of recycling paper?",
+    "options": ["Increases waste", "Saves trees", "Increases pollution", "Uses more energy"],
+    "correct": 1,
+    "explanation": "Recycling paper reduces deforestation and conserves resources."
+  },
+  {
+    "question": "What is 'zero waste' lifestyle?",
+    "options": ["Producing more waste", "Minimizing waste sent to landfills", "Ignoring recycling", "Using single-use products"],
+    "correct": 1,
+    "explanation": "A zero-waste lifestyle aims to minimize waste and promote reuse."
+  },
+  {
+    "question": "What is a landfill?",
+    "options": ["A recycling plant", "A compost pit", "A site for waste disposal", "A factory"],
+    "correct": 2,
+    "explanation": "A landfill is a designated site for waste disposal."
+  },
+  {
+    "question": "What does 'urbanization' refer to?",
+    "options": ["Increase in rural population", "Movement of people to cities", "Decline of industries", "Growth of forests"],
+    "correct": 1,
+    "explanation": "Urbanization means an increase in the population living in cities."
+  },
+  {
+    "question": "Which of these practices harms urban sustainability?",
+    "options": ["Public transport", "Green buildings", "Littering", "Recycling"],
+    "correct": 2,
+    "explanation": "Littering damages urban cleanliness and sustainability."
+  },
+  {
+    "question": "Which of these materials can be recycled many times?",
+    "options": ["Plastic", "Glass", "Food waste", "Wood"],
+    "correct": 1,
+    "explanation": "Glass can be recycled repeatedly without losing quality."
+  },
+  {
+    "question": "What is the main objective of SDG 11?",
+    "options": ["Reduce hunger", "Promote clean energy", "Make cities inclusive and sustainable", "Ensure gender equality"],
+    "correct": 2,
+    "explanation": "SDG 11 ensures sustainable cities and communities."
+  },
+  {
+    "question": "Which of the following contributes to air pollution in cities?",
+    "options": ["Planting trees", "Vehicle emissions", "Solar panels", "Recycling"],
+    "correct": 1,
+    "explanation": "Vehicle emissions release harmful gases contributing to air pollution."
+  },
+  {
+    "question": "Which is an example of a sustainable transport option?",
+    "options": ["Electric buses", "Diesel cars", "Private jets", "Petrol scooters"],
+    "correct": 0,
+    "explanation": "Electric buses reduce carbon emissions and promote clean transport."
+  },
+  {
+    "question": "What is rainwater harvesting?",
+    "options": ["Waste management", "Collecting and storing rainwater", "Water pollution", "Groundwater extraction"],
+    "correct": 1,
+    "explanation": "Rainwater harvesting is the process of collecting and storing rainwater for use."
+  },
+  {
+    "question": "Which city initiative promotes bicycle sharing for sustainability?",
+    "options": ["Smart bikes", "Electric cars", "Diesel taxis", "Plastic recycling"],
+    "correct": 0,
+    "explanation": "Bike-sharing systems encourage eco-friendly commuting."
+  },
+  {
+    "question": "Which waste type includes batteries and chemical waste?",
+    "options": ["Wet waste", "Dry waste", "Hazardous waste", "E-waste"],
+    "correct": 2,
+    "explanation": "Batteries and chemicals fall under hazardous waste."
+  },
+  {
+    "question": "Which of these helps in reducing water pollution?",
+    "options": ["Dumping waste in rivers", "Proper sewage treatment", "Using plastic bags", "Throwing oils in drains"],
+    "correct": 1,
+    "explanation": "Proper sewage treatment prevents harmful discharge into rivers."
+  },
+  {
+    "question": "Which of the following is biodegradable?",
+    "options": ["Banana peel", "Plastic bag", "Glass", "Metal can"],
+    "correct": 0,
+    "explanation": "Banana peels decompose naturally and are biodegradable."
+  },
+  {
+    "question": "What is 'urban green space'?",
+    "options": ["Parking area", "Parks and gardens", "Industrial zones", "Road networks"],
+    "correct": 1,
+    "explanation": "Urban green spaces are parks and gardens that improve city air quality."
+  },
+  {
+    "question": "What is one effect of poor waste management?",
+    "options": ["Cleaner environment", "Groundwater contamination", "Increased biodiversity", "More recycling"],
+    "correct": 1,
+    "explanation": "Improper waste disposal can pollute groundwater sources."
+  },
+  {
+    "question": "Which of these practices conserves electricity?",
+    "options": ["Leaving lights on", "Using LED bulbs", "Running fans all day", "Leaving devices plugged in"],
+    "correct": 1,
+    "explanation": "LED bulbs use less power and help conserve electricity."
+  },
+  {
+    "question": "Which UN body monitors progress on SDGs?",
+    "options": ["WHO", "UNDP", "IMF", "WTO"],
+    "correct": 1,
+    "explanation": "The United Nations Development Programme (UNDP) tracks SDG progress."
+  },
+  {
+    "question": "Which of the following is an example of renewable energy?",
+    "options": ["Wind power", "Coal", "Oil", "Diesel"],
+    "correct": 0,
+    "explanation": "Wind power is a renewable source of energy."
+  },
+  {
+    "question": "Which of these actions can reduce plastic pollution?",
+    "options": ["Using cloth bags", "Buying bottled water", "Throwing plastic in rivers", "Using disposable cups"],
+    "correct": 0,
+    "explanation": "Using cloth or reusable bags helps reduce plastic waste."
+  },
+  {
+    "question": "What is urban resilience?",
+    "options": ["City’s ability to recover from challenges", "City expansion", "Population increase", "Waste generation"],
+    "correct": 0,
+    "explanation": "Urban resilience refers to a city's ability to recover from disasters and adapt to change."
+  },
+  {
+    "question": "Which of these is a good waste management practice in households?",
+    "options": ["Mixing all waste", "Segregating wet and dry waste", "Throwing garbage outside", "Burning plastic waste"],
+    "correct": 1,
+    "explanation": "Segregating waste at home enables recycling and proper disposal."
+  },
+  {
+    "question": "What is the best way to dispose of kitchen waste?",
+    "options": ["Landfill", "Burning", "Composting", "Dumping in water"],
+    "correct": 2,
+    "explanation": "Kitchen waste can be composted to create natural fertilizer."
+  },
+  {
+    "question": "Which city was the first in India to implement a waste segregation rule?",
+    "options": ["Indore", "Bengaluru", "Delhi", "Hyderabad"],
+    "correct": 1,
+    "explanation": "Bengaluru was among the first Indian cities to make waste segregation mandatory."
+  },
+  {
+    "question": "Which of these helps make communities sustainable?",
+    "options": ["Inclusive housing", "Unplanned growth", "Deforestation", "Pollution"],
+    "correct": 0,
+    "explanation": "Inclusive housing promotes equitable and sustainable communities."
+  }
+]
